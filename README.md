@@ -2,7 +2,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kousik27-23&label=Profile%20views&color=0e75b6&style=flat" alt="kousik27-23" /> </p>
 
-- 🔭 I’m currently working on **online trading website**
+- 🔭 I’m currently working on **online trading website and gaming website**
 
 - 🌱 I’m currently learning **java and Full-stack web development**
 
