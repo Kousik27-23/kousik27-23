@@ -8,7 +8,7 @@
 
 - 👯 I’m looking to collaborate on **Java Fullstack Development**
 
-- 💬 Ask me about **Java,Python,MYSQL**
+- 💬 Ask me about **HTML,CSS,Bootstrap,JavaScript,React,Java,Springboot,MYSQL**
 
 - 📫 How to reach me **kousikghadai@gmail.com**
 
