@@ -2,13 +2,13 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kousik27-23&label=Profile%20views&color=0e75b6&style=flat" alt="kousik27-23" /> </p>
 
-- 🔭 I’m currently working on **Billing Software**
+- 🔭 I’m currently working on **Billing Software Project**
 
-- 🌱 I’m currently learning **java and Full-stack web development**
+- 🌱 I’m currently learning **java Full-stack **
 
 - 👯 I’m looking to collaborate on **Java Fullstack Development**
 
-- 💬 Ask me about **HTML,CSS,Bootstrap,JavaScript,React,Java,Springboot,MYSQL**
+- 💬 Ask me about **HTML,CSS,Bootstrap,JavaScript,React,Java,Springboot,MYSQL,Oracle**
 
 - 📫 How to reach me **kousikghadai@gmail.com**
 
